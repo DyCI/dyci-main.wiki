@@ -1,5 +1,19 @@
 To install dyci, you just need to run **install.sh** from Install directory
 
-*  git clone https://github.com/DyCI/dyci-main.git 
-*  cd dyci-main/Install/ 
-*  ./install.sh >
+`git clone https://github.com/DyCI/dyci-main.git`  
+`cd dyci-main/Install/ `  
+`./install.sh`  
+
+Hopefuly, you'll see this log:
+> == Backing up clang : Done.  
+> == Faking up clang : Done.  
+> == Preparing dyci-recompile : Done.  
+> == Copying scripts : Done.  
+> == AppCode found. Installing DYCI as AppCode external tool : Done.  
+> == Installing Xcode DCI plugin : Done.  
+>   Now you can use DCI from the Xcode :P (^X)  
+>  
+>DCI was successfully installed!  
+
+If so, then you ready to use dyci in your project.
+Restart Xcode or AppCode, and [start using it](https://github.com/DyCI/dyci-main/wiki/Using-dyci)
