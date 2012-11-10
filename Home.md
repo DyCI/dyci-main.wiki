@@ -21,7 +21,7 @@ If you curious about How [how it works](https://github.com/DyCI/dyci-main/wiki/H
 
 
 ##Some points of view
-1. Dyci is not a tool for loading new code in application.
+1. Dyci is not about loading new code in application.
 2. Dyci is about speeding up development.
 3. Each time, you are using dyci, it saves your time.
 
