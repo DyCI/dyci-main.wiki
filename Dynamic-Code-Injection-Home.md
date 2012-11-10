@@ -2,7 +2,7 @@
 Dynamic code injection tool.
 Allows you to inject your code into running iOS application, whithout restarting it.
 
-## Reasons, why do you need this tool? 
+## Reasons, why do you need this tool 
 * It's good for applying small logic changes 
 * It's good for quick small fixes on big projects.
 * It's good for debugging purposes. Remember, you can inject any code at runtime. Logging is the code also.
