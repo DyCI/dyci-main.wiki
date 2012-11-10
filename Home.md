@@ -2,6 +2,9 @@
 Dynamic code injection tool.
 Allows you to inject your code into running iOS application, whithout restarting it.
 
+## Installation
+If you already know, what this library is about, you can move to [Installation page](https://github.com/DyCI/dyci-main/wiki/Installation)
+
 ## Reasons, why do you need this tool 
 * It's good for applying small logic changes 
 * It's good for quick small fixes on big projects.
@@ -16,6 +19,7 @@ Allows you to inject your code into running iOS application, whithout restarting
 ## How it works
 If you curious about How [how it works](https://github.com/DyCI/dyci-main/wiki/How-it-Works), you can read about it in [wiki](https://github.com/DyCI/dyci-main/wiki/How-it-Works).
 
+
 ##Some points of view
 1. Dyci is not a tool for loading new code in application.
 2. Dyci is about speeding up development.
@@ -24,5 +28,4 @@ If you curious about How [how it works](https://github.com/DyCI/dyci-main/wiki/H
 
 ##WARNING
 Please, do not use this tool in your real applications, that you about to publish in App Store. Dyci won't work on devices by default. It was made for purpose. Dynamic code injection is good for development, but it will leave huge security hole if you put it in your application. Please, do not :) I warned you.
-
 
