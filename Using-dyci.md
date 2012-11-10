@@ -34,24 +34,29 @@ It's because they already passed "initialization phase", i.e. view was already l
 For this case, you need to implement `-(void)updateOnClassInjection` in class, that you're going to inject.  
 This method will be called on each class injection on all instances of this class, and instances of this class subclasses.  
 For example, in dyci example, you could see this kind of code:  
-`- (void)viewDidLoad {  
-   [super viewDidLoad];  
-   [self createGUI];  
-}
-...  
+```
+- (void)viewDidLoad {
+   [super viewDidLoad];
+   [self createGUI];
 
-- (void)updateOnClassInjection {  
-  
+}
+
+- (void)updateOnClassInjection {
    // "Emulating" viewDidLoad method  
    // Cleaning up all views and  
-   NSArray * subviews = [[self view] subviews];  
-   for (UIView * v in subviews) {  
-      [v removeFromSuperview];  
-   }  
-  
-   [self createGUI];  
-}  
-`
+   NSArray * subviews = [[self view] subviews];
+   for (UIView * v in subviews) {
+      [v removeFromSuperview];
+   }
+   [self createGUI];
+}
+```
 
+Note, that `-(void)updateOnClassInjection` is optional method. You do not need to place it in each class you want ot be updated. But in case, if you need to "reconfigure" your class, or "emulate" recreation, use it :)
+
+##Update on resource injection
+Dyci allows you not only to inject code. But, to inject resources also. At current moment you can inject only **.png** and **.jpg** files. These files shouldn't be localizible (_We're working on localizable files support_)  
+So, in case if you need to peform some additional logic on resources injection (flush buffers, re-read data), you just need to override next method  
+`- (void)updateOnResourceInjection:(NSString *)resourcePath`  
 
 
