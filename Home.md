@@ -13,8 +13,8 @@ Allows you to inject your code into running iOS application, whithout restarting
 * You don't need to prepare/modify/lock your code for dyci 
 * Your changes are always saved (They will not be discarded on next run)
 
+## How it works
 If you curious about How [how it works](https://github.com/DyCI/dyci-main/wiki/How-it-Works), you can read about it in [wiki](https://github.com/DyCI/dyci-main/wiki/How-it-Works).
-
 
 ##Some points of view
 1. Dyci is not a tool for loading new code in application.
