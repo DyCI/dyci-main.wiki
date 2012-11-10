@@ -1,5 +1,9 @@
-## How it works
 There's three main parts in DYCI
+
+* Clang-proxy compiler
+* Dynamic library compiler
+* iOS Dyci Library
+
 ### Clang-proxy compiler
 At installation phase, your clang compiler will be switched to the "fake" one.
 Main purpose of this clang-proxy compiler is to save parameters for each file that was compiled.
