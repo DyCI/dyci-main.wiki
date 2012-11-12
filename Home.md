@@ -22,7 +22,7 @@ If you curious about How [how it works](https://github.com/DyCI/dyci-main/wiki/H
 ##Example
 There's one example in sources  
 There's video about Tic-Tac-Toe game creation without project restart  
-[Video at Youtube](http://www.youtube.com/watch?feature=player_detailpage&v=X2jW1K1rQAo)
+[Video at Youtube](https://www.youtube.com/watch?v=8nyEpAqUug4)
 
 
 ##Some points of view
