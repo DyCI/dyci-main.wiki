@@ -28,6 +28,7 @@
 // Helpful, when you are new to the project and 
 // have lost in big about of view controllers
 // And you don't know which controller are you currently see
+// This method was found in base (__PROJECTPREFIX__)ViewController
 - (void)updateOnClassInjection {
    if ([self isViewLoaded]) {
 
