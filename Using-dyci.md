@@ -53,9 +53,9 @@ For example, in dyci example, you could see this kind of code:
 ```
 
 Note, that `-(void)updateOnClassInjection` is optional method. You do not need to place it in each class you want ot be updated. But in case, if you need to "reconfigure" your class, or "emulate" recreation, use it :)
+There's [some thoughts](https://github.com/DyCI/dyci-main/wiki/Injection-Guidelines) about what you should and what you shouldn't write in `-(void)updateOnInjectionClass` method.
 
 ##Update on resource injection
 Dyci allows you not only to inject code. But, to inject resources also. At current moment you can inject only **.png** and **.jpg** files. These files shouldn't be localizible (_We're working on localizable files support_)  
 So, in case if you need to peform some additional logic on resources injection (flush buffers, re-read data), you just need to override next method  
 `- (void)updateOnResourceInjection:(NSString *)resourcePath`  
-
