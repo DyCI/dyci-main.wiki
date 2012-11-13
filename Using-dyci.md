@@ -6,7 +6,7 @@ There's plenty ways to add dyci to your project, but these two are the most pref
 ##As subproject
 Just grab dyci project to your workspace
 Add it as dependecy in your project
-![Adding as static library](https://raw.github.com/DyCI/dyci-main/gh-pages/img/dyci-adding-as-static-library.png)
+![Adding as static library](https://raw.github.com/DyCI/dyci.github.com/master/img/dyci-adding-as-static-library.png)
 
 ##As Cocoa Pod
 TBD
@@ -58,5 +58,4 @@ Note, that `-(void)updateOnClassInjection` is optional method. You do not need t
 Dyci allows you not only to inject code. But, to inject resources also. At current moment you can inject only **.png** and **.jpg** files. These files shouldn't be localizible (_We're working on localizable files support_)  
 So, in case if you need to peform some additional logic on resources injection (flush buffers, re-read data), you just need to override next method  
 `- (void)updateOnResourceInjection:(NSString *)resourcePath`  
-
 
