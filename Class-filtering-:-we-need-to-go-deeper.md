@@ -5,7 +5,7 @@ This is the way how dyci works. We need this to notify objects that already exis
 
 But... we don't need this logic in some 'Specific' classes. Reasons can be varied. Some classes simply doesn't work with swizzled methods.. Using this logic in other classes can lead to big overhead. 
 
-Currently, **NSObject+DYCInjection** have `+ (BOOL)shouldPerformRuntimeCodeInjectionOnObject:(id)instance;` method that will return **NO** on objects that have classes with next prefixes:
+Currently, **NSObject+DYCInjection** category have `+ (BOOL)shouldPerformRuntimeCodeInjectionOnObject:(id)instance;` method that will return **NO** on objects that have classes with next prefixes:
 
 * **_** (Some specific private classes)
 * **CF** - Core Foundation Classes (Filtered because it wont' work correctly with dyci)
