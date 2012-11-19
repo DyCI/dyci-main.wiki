@@ -3,13 +3,15 @@ At first, please, look to example, that goes with the main project. Really:)
 #Adding sources
 There's plenty ways to add dyci to your project, but these two are the most preferable
 
+##As CocoaPod
+Just add this line in your [PodFile](http://cocoapods.org/)  
+`pod 'dyci', :git => 'https://github.com/DyCI/dyci-main.git'`  
+FYI, CocoaPods are great! :)  
+
 ##As subproject
 Just grab dyci project to your workspace
 Add it as dependecy in your project
 ![Adding as static library](https://raw.github.com/DyCI/dyci.github.com/master/img/dyci-adding-as-static-library.png)
-
-##As Cocoa Pod
-TBD
 
 #Enabling Dyci
 In your applocation entry point (AppDelegate), write next line  
