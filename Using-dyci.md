@@ -29,6 +29,19 @@ Note that, you need your application to be running, to use this tool :)
 Each time, you pressing '^X', your class is being injected to your running application.  
 If you have errors in your code, then Xcode will fail and show alert with notification that code cannot be compiled.  
 If all went good, you see alot of information about injection in Console. Read it carefully. At least first time.  
+```
+================================================= 
+Found new DCI ... Loading
+objc[4334]: Class DYCIViewController is implemented in both ... One of the two will be used. Which one is undefined.
+DCI was successfully loaded
+Searching classes to inject
+Injecting  class : DYCIViewController
+Injecting meta class : DYCIViewController
+Class (DYCIViewController) and their subclasses instances would be notified with
+ - (void)updateOnClassInjection 
+Class was successfully injected
+  
+```
 
 ##Update on class injection
 Sometimes, default code injection doesn't allow you to correctly update objects that was already created.  
