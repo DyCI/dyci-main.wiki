@@ -1,2 +1,5 @@
 **Q**:I've installed dyci, and pressing ^X, and green dot appears, but my code isn't updated.   
 **A**:Make sure, you correctly [added dyci](https://github.com/DyCI/dyci-main/wiki/Using-dyci) to your project  
+
+**Q**:I've installed dyci, and pressing ^X, and green dot appears, And I see logs that my code is updated, but I don't see the changes.   
+**A**:If you're see logs that your code was updated - then it is updated :) But some part of your application need to call this new code. See [update on injection](https://github.com/DyCI/dyci-main/wiki/Update-on-Injection) page.
