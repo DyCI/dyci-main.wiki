@@ -1,6 +1,6 @@
 At first, please, look to example, that goes with the main project. Really:)
 
-#Adding sources
+# #1Adding sources
 There's plenty ways to add dyci to your project, but these two are the most preferable
 
 ##As CocoaPod
@@ -13,7 +13,7 @@ Just grab dyci project to your workspace
 Add it as dependecy in your project
 ![Adding as static library](https://raw.github.com/DyCI/dyci.github.com/master/img/dyci-adding-as-static-library.png)
 
-#Enabling Dyci
+# #2 Enabling Dyci
 In your applocation entry point (AppDelegate), write next line  
 `[SFDynamicCodeInjection enable];`  
 Done. You successfully enabled dyci.
@@ -21,7 +21,7 @@ Done. You successfully enabled dyci.
 ##First-time recompilation.
 At the same first time you need clean your project and recompile. In other case, you won't be able to use dyci, since, it wont be able to compile your file correctly
 
-#Using!
+# #3 Using!
 
 ##Recompile and Inject
 If you successfully installed dyci, you have additional menu item in "Product" menu in Xcode, with "Recompile and Inject ^X" name.  
