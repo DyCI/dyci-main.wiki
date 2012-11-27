@@ -6,7 +6,12 @@ Allows you to inject your code into running iOS application, whithout restarting
 If you already know, what this tool is about, you can move to [Installation page](https://github.com/DyCI/dyci-main/wiki/Installation)
 
 ## Adding to your project
-After installation, you need to [add dyci library](https://github.com/DyCI/dyci-main/wiki/Using-dyci) to your project
+After installation, you need to add dyci library to your project  
+If you are using [CocoaPods](https://github.com/CocoaPods/CocoaPods), then, just add this line to your PodFile  
+
+`pod 'dyci', :git => 'https://github.com/DyCI/dyci-main.git'` 
+
+If not, then, you can add dyci in [other ways](https://github.com/DyCI/dyci-main/wiki/Using-dyci)
 
 ## Reasons, why do you need this tool 
 * It's good for applying small logic changes 
