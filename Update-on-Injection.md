@@ -3,10 +3,10 @@ This page is answer on question "Why, even if I see that my controller changes, 
 
 ##Update on class injection
 Sometimes, default code injection doesn't allow you to correctly update objects that was already created.  
-It's because they already passed "initialization phase", i.e. view was already loaded to ViewController, controller had already called `initWithNibName:` method  
-For this case, you need to implement `-(void)updateOnClassInjection` in class, that you're going to inject.  
+It's because they already passed "initialization phase", i.e. view was already loaded to ViewController, controller had already called `initWithNibName:` method. 
+In this case, you need to implement `-(void)updateOnClassInjection` in class, that you're going to inject.  
 This method will be called on each class injection on all instances of this class, and instances of this class subclasses.  
-For example, in dyci example, you could see this kind of code:  
+For example, in dyci example project, you could see this kind of code:  
 ```
 - (void)viewDidLoad {
    [super viewDidLoad];
