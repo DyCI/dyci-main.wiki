@@ -46,4 +46,4 @@ Class was successfully injected
 If you don't see these lines, then something went wrong. Recheck your previous steps.
 
 ##Success
-
+If you don't see changes [read further](https://github.com/DyCI/dyci-main/wiki/Update-on-Injection)
