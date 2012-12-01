@@ -20,17 +20,9 @@ This is the best way for those, who have non-ARC projects, or have projects stru
 3. Make sure that you have `-ObjC` flag in `Other Linker Flags` setting  
 
 # #2 Enabling Dyci
-In your applocation entry point (AppDelegate), add import line, 
-```
-#import "SFDynamicCodeInjection.h"      // In case of dependent project or CocoaPod
-#import <dyci/SFDynamicCodeInjection.h> // In case of dyci.framework
-```
-
-In `applicationDidFinishLaunching` method, add next line  
-
-`[SFDynamicCodeInjection enable];`  
-
-That's all. Dyci is enabled on your project now, so you can use it.
+All you need to enable dyci is to correctly oeform previous task.  
+That's all. Dyci is enabled on your project now, so you can use it.  
+If all went ok, then you'l see log, that will have announce about dyci enabled state.
 
 ###First-time recompilation.
 At the same first time you need clean your project and recompile. In other case, you won't be able to use dyci, since, it wont be able to compile your file correctly
