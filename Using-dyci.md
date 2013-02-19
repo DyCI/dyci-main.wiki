@@ -1,6 +1,6 @@
 At first, please, look to example, that goes with the main project. Really:)
 
-# #1Adding sources
+# #1 Adding sources
 There's plenty ways to add dyci to your project, but these two are the most preferable
 
 ###As CocoaPod
@@ -50,6 +50,20 @@ Class was successfully injected
 ```
 
 If you don't see these lines, then something went wrong. Recheck your previous steps.
+
+### For AppCode users
+Now hotkey for AppCode is not implemented "out from the box". But you can easy add it!  
+Just find "Keymap" in AppCode Preferences, find "DyCI" there and add any hotkey you want ;)
+![AppCode keymap](http://i48.tinypic.com/257ko5x.png)
+
+**If your are not sure, that DyCI was installed correctly.**  
+Look at these screenshots.   
+First, find "External Tools" in AppCode Preferences. Look if "DyCI" is checked.
+![External Tools in AppCode Preferences](http://i46.tinypic.com/le7eo.png)
+
+Then you can edit its setting.   
+Be sure, that you have folder **~/.dyci/scripts/** your system and DyCI scripts in it (such as dyci-recompile.py)
+![Path for DyCI script files](http://i45.tinypic.com/29c5bex.png)
 
 # #4 Success
 If you don't see changes [read further](https://github.com/DyCI/dyci-main/wiki/Update-on-Injection)
