@@ -1,7 +1,7 @@
 At first, please, look to example, that goes with the main project. Really:)
 
 # #0 Installation
-Make sure you've installed dyci via `install.sh` script, like described (here)[https://github.com/DyCI/dyci-main/wiki/Installation]
+Make sure you've installed dyci via `install.sh` script, like described [here](https://github.com/DyCI/dyci-main/wiki/Installation)
 
 # #1 Adding sources
 There's plenty ways to add dyci to your project, but these two are the most preferable
