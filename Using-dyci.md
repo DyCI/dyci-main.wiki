@@ -18,7 +18,7 @@ Add it as dependecy in your project
 
 ###As static framework
 This is the best way for those, who have non-ARC projects, or have projects structure without workspace.  
-1. Download **dyci.framework** from [Downloads page](https://github.com/DyCI/dyci-main/downloads)  
+1. Download **dyci.framework** [v0.1.5](https://github.com/DyCI/dyci-main/raw/framework/v0.1.5/dyci.framework-v0.1.5.zip)  
 2. Add Framework to your project  
 3. Make sure that you have `-ObjC` flag in `Other Linker Flags` setting  
 
