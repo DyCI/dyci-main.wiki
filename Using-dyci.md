@@ -11,16 +11,15 @@ Just add this line in your [PodFile](http://cocoapods.org/)
 `pod 'dyci', :git => 'https://github.com/DyCI/dyci-main.git'`  
 FYI, CocoaPods are great! :)  
 
-###As subproject
-Just grab dyci project to your workspace
-Add it as dependecy in your project
-![Adding as static library](https://raw.github.com/DyCI/dyci.github.com/master/img/dyci-adding-as-static-library.png)
-
-###As static framework
-This is the best way for those, who have non-ARC projects, or have projects structure without workspace.  
+### Or as static framework
 1. Download **dyci.framework** [v0.1.5](https://github.com/DyCI/dyci-main/raw/framework/v0.1.5/dyci.framework-v0.1.5.zip)  
 2. Add Framework to your project  
 3. Make sure that you have `-ObjC` flag in `Other Linker Flags` setting  
+
+###Or as subproject
+Just grab dyci project to your workspace
+Add it as dependecy in your project
+![Adding as static library](https://raw.github.com/DyCI/dyci.github.com/master/img/dyci-adding-as-static-library.png)
 
 # #2 Enabling Dyci
 All you need to enable dyci is to correctly oeform previous task.  
