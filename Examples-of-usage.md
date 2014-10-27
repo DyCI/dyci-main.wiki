@@ -1,6 +1,6 @@
-## Examples of usage
+### UIView
 
-### UIView re-layouting
+Relayout and redraw the view
 
 ```
 - (void)updateOnClassInjection {    
@@ -10,6 +10,8 @@
 
 ```
 ### UIViewControllers view re-creation
+
+Recreate the views
 
 ```
 - (void)updateOnClassInjection {    
@@ -22,6 +24,46 @@
 }
 ```
 
+
+### Notifications
+
+ You can observe for changes in any class by saying
+
+```
+#if TARGET_IPHONE_SIMULATOR
+
+- (void)someMethod {
+    [[NSNotificationCenter defaultCenter] addObserver:self
+                                             selector:@selector(classInjectionNotification:)
+                                                 name:@"SFInjectionsClassInjectedNotification"
+                                               object:nil];
+}
+
+- (void)classInjectionNotification:(NSNotification *)notification {
+    NSLog(@"Class '%@' was injected", NSStringFromClass((Class)notification.object));
+}
+
+#endif
+```
+ 
+ Or by specifying a specific class
+
+```
+#if TARGET_IPHONE_SIMULATOR
+
+- (void)someMethod {
+    [[NSNotificationCenter defaultCenter] addObserver:self
+                                             selector:@selector(myViewControllerClassInjectionNotification:)
+                                                 name:@"SFInjectionsClassInjectedNotification"
+                                               object:(id)[MyViewController class]];
+}
+
+- (void)myViewControllerInjected:(NSNotification *)notification {
+    NSLog(@"MyViewController got injected");
+}
+
+#endif
+```
 
 ### UIViewControllers locations (Debugging purposes)
 ```
@@ -50,5 +92,3 @@
 }
 
 ```
-
- 
