@@ -58,7 +58,7 @@ Recreate the views
                                                object:(id)[MyViewController class]];
 }
 
-- (void)myViewControllerInjected:(NSNotification *)notification {
+- (void)myViewControllerClassInjectionNotification:(NSNotification *)notification {
     NSLog(@"MyViewController got injected");
 }
 
