@@ -11,10 +11,17 @@ Just add this line in your [PodFile](http://cocoapods.org/)
 `pod 'dyci', :git => 'https://github.com/DyCI/dyci-main.git'`  
 FYI, CocoaPods are great! :)  
 
-### Or as static framework
+### Or as static precompiled framework
 1. Download **dyci.framework** [v0.1.5.6](https://github.com/DyCI/dyci-main/raw/framework/v0.1.5.6/dyci.framework-v0.1.5.6.zip)  
 2. Add Framework to your project  
 3. Make sure that you have `-ObjC` flag in `Other Linker Flags` setting  
+
+### Or build framework from latest sources
+1. Clone the master repository  
+2. Run ./build_framework.sh ind `Dynamic Code Injection` directory  
+3. Grab compiled framework out of the `output` directory  
+4. Add Framework to your project  
+5. Make sure that you have `-ObjC` flag in `Other Linker Flags` setting  
 
 ###Or as subproject
 Just grab dyci project to your workspace
