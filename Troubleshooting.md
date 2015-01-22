@@ -9,9 +9,35 @@
 ```Couldn't load index file...``` error  
 **A**:This means that file that mentioned was compiled BEFORE dyci was installed. In order to fix this issue you need to clean project, and recompile it. If you're still getting this error, feel free to post [the issue](https://github.com/DyCI/dyci-main/issues) with more detailed description.
 
+If your ~/.dyci/index/ is empty, see next question.
+
+**Q**: I've clean & recompiled my project, and the `~/.dyci/index/` directory is empty.
+
+Check to see if you are using the command line developer tools bundled with Xcode. Run `xcode-select -p` to see where the developer tools are installed. It should be a path within the Xcode app:
+
+```
+/Applications/Xcode.app/Contents/Developer
+```
+
+If you installed the command line tools separately, you might get this path:
+
+```
+/Library/Developer/CommandLineTools/
+```
+
+This is the wrong path. Switch to the tools bundled with Xcode.app:
+
+```
+xcode-select -s /Applications/Xcode.app/Contents/Developer
+```
+
+Then run install.sh again to reinstall dyci (remember to fix UUID issue).
+
 **Q**:I've installed dyci, and pressing ^X, and red dot appears And I see  
 ```Couldn't load file Error : dlopen(.../dyci4562616.dylib, 10): Symbol not found: _OBJC_CLASS_$_Class ... ```  
 **A**:Make sure, that your schema build configuration is Debug, not Release. Also check "Build Settings" > "Symbols hidden by default" > NO for Debug.
+
+
 
 ##### Xcode upgrade issues
 **Q**:I've updated my Xcode to new version, and dyci stopped to work.   
