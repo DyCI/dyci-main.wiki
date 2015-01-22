@@ -13,6 +13,8 @@ If your ~/.dyci/index/ is empty, see next question.
 
 **Q**: I've clean & recompiled my project, and the `~/.dyci/index/` directory is empty.
 
+This is because Xcode is not using the clang proxy installed by dyci. Before you install dyci, you need to make sure that your system is configured to use the developer tools bundled with Xcode.
+
 Check to see if you are using the command line developer tools bundled with Xcode. Run `xcode-select -p` to see where the developer tools are installed. It should be a path within the Xcode app:
 
 ```
