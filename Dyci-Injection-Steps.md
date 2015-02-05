@@ -6,6 +6,7 @@ You just need install dyci first :)
 3. Locate previous compilation parameters   
    3.1. Locate latest build dir     
    3.2. Find compilation string from previous build files ([xcactivity-parser](https://github.com/DyCI/xcactivity-parser))   
+   3.3. Find working directory for compilation   
 
 4. Compile file with changes  
 
