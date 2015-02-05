@@ -9,6 +9,8 @@ You just need install dyci first :)
    3.3. Find working directory for compilation   
 
 4. Compile file with changes  
+   4.1. Compile file itself  
+   4.2. Link compiled object file in dynamic library  
 
 5. Notify about new file with changes  
 
