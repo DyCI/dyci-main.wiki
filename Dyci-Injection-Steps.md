@@ -4,9 +4,10 @@ You just need install dyci first :)
 2. Locate file that should be injected    
 
 3. Locate previous compilation parameters   
-   3.1. Locate latest build dir     
+   3.1. Locate latest build dir   
    3.2. Find compilation string from previous build files ([xcactivity-parser](https://github.com/DyCI/xcactivity-parser))   
    3.3. Find working directory for compilation   
+   3.4. Locate architecture of file need to be injected  
 
 4. Compile file with changes  
    4.1. Compile file itself  
