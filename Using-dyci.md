@@ -29,7 +29,7 @@ Add it as dependecy in your project
 ![Adding as static library](https://raw.github.com/DyCI/dyci.github.com/master/img/dyci-adding-as-static-library.png)
 
 # #2 Enabling Dyci
-All you need to enable dyci is to correctly oeform previous task.  
+All you need to enable dyci is to correctly perform the previous task.  
 That's all. Dyci is enabled on your project now, so you can use it.  
 If all went ok, then you'l see log, that will have announce about dyci enabled state.
 
