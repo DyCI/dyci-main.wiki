@@ -1,4 +1,4 @@
-# dyci
+# DYCI
 Dynamic code injection tool.
 Allows you to inject your code into running iOS application, whithout restarting it.
 
