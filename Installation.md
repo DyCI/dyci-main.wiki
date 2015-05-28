@@ -17,3 +17,8 @@ Hopefuly, you'll see this log:
 
 If so, then you ready to use dyci in your project.
 Restart Xcode or AppCode, and [start using it](https://github.com/DyCI/dyci-main/wiki/Using-dyci)
+
+## If you're not going to use in Command Line, or AppCode, (Only in Xcode) you can try installation with
+`git clone https://github.com/DyCI/dyci-main.git`  
+`cd dyci-main/Install/ `  
+`./install.sh -s`  
