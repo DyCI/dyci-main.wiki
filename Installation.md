@@ -23,3 +23,5 @@ If you're not going to use in Command Line, or AppCode, (Only in Xcode) you can 
 `git clone https://github.com/DyCI/dyci-main.git`  
 `cd dyci-main/Install/ `  
 `./install.sh -s`  
+
+More about this here : https://github.com/DyCI/dyci-main/releases/tag/1.6
