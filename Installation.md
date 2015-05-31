@@ -1,5 +1,5 @@
 To install dyci, you just need to run **install.sh** from Install directory
-
+`cd /tmp`  
 `git clone https://github.com/DyCI/dyci-main.git`  
 `cd dyci-main/Install/ `  
 `./install.sh`  
