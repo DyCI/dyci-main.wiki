@@ -6,7 +6,7 @@ If you're not going to use in Command Line, or AppCode, (Only in Xcode) you can 
 More about this here : https://github.com/DyCI/dyci-main/releases/tag/1.6
 
 ## Other variants
-It's better to use Xcode only variant, since this one is not stable enough 
+It's better to use Xcode only variant, since this one is not stable enough   
 To install dyci, you just need to run **install.sh** from Install directory  
 `cd /tmp`  
 `git clone https://github.com/DyCI/dyci-main.git`  
